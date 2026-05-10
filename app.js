@@ -22,7 +22,11 @@ async function fetchUsers() {
 
     } catch (error) {
         // Manejo de errores
-        usersContainer.innerHTML = "<p>Error al cargar los usuarios</p>";
+        usersContainer.innerHTML = `
+            <p class="error">
+                ❌ No se pudieron cargar los usuarios. Intenta más tarde.
+            </p>
+        `;
         console.error(error);
     }
 }
