@@ -51,7 +51,7 @@ main {
 }
 
 .user-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
     box-shadow: 0 10px 20px rgba(0,0,0,0.15);
 }
 
@@ -60,7 +60,16 @@ main {
 }
 
 .user-card p {
+    animation: fadeIn 0.3s ease-in;
     margin-bottom: 5px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    transition: opacity 0.3s ease-in;
+    to { opacity: 1; 
+        transform: translateY(10px);
+    }
 }
 
 /* ===== FOOTER ===== */
@@ -69,6 +78,43 @@ footer {
     color: white;
     text-align: center;
     padding: 10px;
+}
+
+.search-container {
+  margin: 25px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+#user-count {
+  font-weight: bold;
+}
+
+.search-container input {
+  width: 100%;
+  max-width: 520px; /* ↑ un poco más ancho */
+}
+
+mark {
+  background-color: #ffe58f;
+  padding: 0 2px;
+  border-radius: 4px;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #666;
+  font-size: 18px;
+  padding: 20px;
 }
 
 /* ===== RESPONSIVE ===== */

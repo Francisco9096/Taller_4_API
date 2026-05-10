@@ -23,14 +23,21 @@
 
     <!-- CONTENIDO PRINCIPAL -->
     <main>
+        
+    <!-- Barra superior: contador + buscador -->
+    <div class="toolbar">
+        <p id="user-count"></p>
 
-        <!-- 
-            Esta sección estará VACÍA al inicio.
-            JavaScript se encargará de llenar esta sección
-            con tarjetas creadas dinámicamente.
-        -->
-        <section id="users-container">
-        </section>
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Buscar usuario por nombre o email..."
+            aria-label="Buscar usuarios"
+        />
+    </div>
+
+    <!-- Contenedor donde JS renderiza las tarjetas -->
+    <section id="users-container"></section>
 
     </main>
 
